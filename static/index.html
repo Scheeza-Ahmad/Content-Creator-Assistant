@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Content Creator Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Clothing + Jewelry Studio</p>
+        <h1>Content Creator Assistant</h1>
+        <p class="sub">Make captions, ads, and hashtags in seconds.</p>
+      </section>
+
+      <section class="card">
+        <form id="genForm" class="grid">
+          <div class="field">
+            <label>Brand name</label>
+            <input name="brand" placeholder="Noor Atelier" />
+          </div>
+          <div class="field">
+            <label>Product name</label>
+            <input name="product_name" placeholder="Luna Pearl Set" required />
+          </div>
+          <div class="field">
+            <label>Product type</label>
+            <select name="product_type">
+              <option>Necklace</option>
+              <option>Earrings</option>
+              <option>Ring</option>
+              <option>Bracelet</option>
+              <option>Set</option>
+              <option>Dress</option>
+              <option>Abaya</option>
+              <option>Kurti</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Material</label>
+            <input name="material" placeholder="Gold plated, freshwater pearls" />
+          </div>
+          <div class="field">
+            <label>Price</label>
+            <input name="price" placeholder="PKR 4,500" />
+          </div>
+          <div class="field">
+            <label>Audience</label>
+            <input name="audience" placeholder="Women 18-35" />
+          </div>
+          <div class="field">
+            <label>Occasion</label>
+            <input name="occasion" placeholder="Eid, wedding, daily wear" />
+          </div>
+          <div class="field">
+            <label>Style keywords</label>
+            <input name="keywords" placeholder="minimal, luxe, pearl glow" />
+          </div>
+          <div class="field full">
+            <label>Unique selling point</label>
+            <input name="usp" placeholder="Handmade, limited stock, anti-tarnish" />
+          </div>
+          <div class="field">
+            <label>Call to action</label>
+            <input name="cta" placeholder="DM to order" />
+          </div>
+          <div class="field">
+            <label>Language</label>
+            <select name="language">
+              <option>English</option>
+              <option>Roman Urdu</option>
+              <option>Mix (English + Roman Urdu)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Tone</label>
+            <select name="tone">
+              <option>Luxury/premium</option>
+              <option>Trendy/fun</option>
+              <option>Warm/friendly</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Length</label>
+            <select name="length">
+              <option>short</option>
+              <option selected>medium</option>
+              <option>long</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label>Outputs</label>
+            <div class="checks">
+              <label><input type="checkbox" name="outputs" value="instagram caption" checked />Instagram caption</label>
+              <label><input type="checkbox" name="outputs" value="hashtags" checked />Hashtags</label>
+              <label><input type="checkbox" name="outputs" value="product description" checked />Product description</label>
+              <label><input type="checkbox" name="outputs" value="story ideas" checked />Story ideas</label>
+              <label><input type="checkbox" name="outputs" value="ad copy" checked />Ad copy</label>
+            </div>
+          </div>
+          <button class="btn" type="submit">Generate</button>
+        </form>
+      </section>
+
+      <section class="result">
+        <div class="result-head">
+          <h2>Output</h2>
+          <button id="copyBtn" class="ghost" type="button">Copy</button>
+        </div>
+        <pre id="output"></pre>
+      </section>
+
+      <section class="result">
+        <div class="result-head">
+          <h2>Prompt (for manual use)</h2>
+          <button id="copyPromptBtn" class="ghost" type="button">Copy</button>
+        </div>
+        <pre id="prompt"></pre>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+.env
+frontend/.env
+__pycache__/
+.venv/
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/

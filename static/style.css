@@ -1,0 +1,225 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap");
+
+:root {
+  --bg-1: #f6efe6;
+  --bg-2: #fdebf1;
+  --bg-3: #e9f2ee;
+  --ink: #211c1d;
+  --accent: #b25663;
+  --accent-2: #0d6a68;
+  --accent-3: #6b5a3d;
+  --card: #ffffff;
+  --line: rgba(24, 18, 19, 0.08);
+  --shadow: rgba(15, 8, 15, 0.16);
+  --glow: rgba(178, 86, 99, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: var(--ink);
+  background: radial-gradient(circle at 12% 10%, var(--bg-2), transparent 48%),
+    radial-gradient(circle at 85% 0%, var(--bg-3), transparent 52%),
+    linear-gradient(140deg, var(--bg-1), #f7f3f6 55%, #f1ecef);
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 48px 20px 90px;
+}
+
+.hero {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 34px;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--glow), transparent 70%);
+  top: -30px;
+  right: 10px;
+  filter: blur(6px);
+  z-index: 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 11px;
+  color: var(--accent-2);
+  font-weight: 600;
+  position: relative;
+  z-index: 1;
+}
+
+h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(34px, 4.4vw, 58px);
+  margin: 0;
+  letter-spacing: -0.5px;
+  position: relative;
+  z-index: 1;
+}
+
+.sub {
+  font-size: 16px;
+  max-width: 520px;
+  color: rgba(33, 28, 29, 0.75);
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  background: linear-gradient(160deg, #ffffff, #fbf6f8 65%, #f9f0f1);
+  border-radius: 24px;
+  padding: 26px;
+  box-shadow: 0 24px 45px var(--shadow);
+  border: 1px solid var(--line);
+  margin-bottom: 30px;
+  backdrop-filter: blur(4px);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field label {
+  font-weight: 600;
+  font-size: 13px;
+  letter-spacing: 0.3px;
+  color: rgba(33, 28, 29, 0.85);
+}
+
+.field input,
+.field select {
+  padding: 11px 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(33, 28, 29, 0.12);
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.8);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: rgba(178, 86, 99, 0.55);
+  box-shadow: 0 0 0 3px rgba(178, 86, 99, 0.12);
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+.checks {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.checks label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(33, 28, 29, 0.08);
+}
+
+.btn {
+  background: linear-gradient(135deg, var(--accent), #c06a76 60%, #d48b8e);
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  border-radius: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 12px 24px rgba(178, 86, 99, 0.25);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 28px rgba(178, 86, 99, 0.3);
+}
+
+.result {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 16px 28px rgba(15, 8, 15, 0.12);
+  margin-bottom: 20px;
+  border: 1px solid var(--line);
+}
+
+.result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+pre {
+  white-space: pre-wrap;
+  background: #f7f1f3;
+  padding: 14px;
+  border-radius: 12px;
+  min-height: 120px;
+  border: 1px solid rgba(33, 28, 29, 0.08);
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  padding: 6px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.ghost:hover {
+  transform: translateY(-1px);
+  background: var(--accent);
+  color: white;
+}
+
+.ghost:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.ghost.copied {
+  border-color: #1f8a5b;
+  color: #1f8a5b;
+  background: rgba(31, 138, 91, 0.12);
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 28px 14px 60px;
+  }
+  .card {
+    padding: 18px;
+  }
+}
